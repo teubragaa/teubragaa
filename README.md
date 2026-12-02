@@ -5,7 +5,7 @@ Cloud e dados e fundador da iconsDev.com.br
 
 Sou o desenvolvedor responsável pelas automações do Conselho Regional de Contabilidade da Bahia (CRC-BA). Mapeio processos e fluxos de trabalho, identifico gargalos e ineficiências e desenho soluções para otimizar as rotinas da instituição.
 
-Atuo em todo o ciclo das automações: do levantamento e desenvolvimento à implementação e ao monitoramento. Trabalho com Python, UiPath, low code (n8n, Power Automate) e plataformas de orquestração e agentes de IA.
+Atuo em todo o ciclo das automações: do levantamento e desenvolvimento à implementação. Trabalho com Python, UiPath, low code (n8n, Power Automate) e plataformas de orquestração e agentes de IA.
 
 Também implementei o Grafana para dar visibilidade às automações, acompanhar sua execução e fortalecer a rastreabilidade e a observabilidade dos processos.
 
