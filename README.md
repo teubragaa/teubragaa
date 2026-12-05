@@ -1,7 +1,7 @@
 # Olá! Bem-vindo ao meu GitHub 👋
 
 Sou Mateus Braga, estudante de Engenharia de Software, com foco em automação,
-Cloud e dados e fundador da iconsDev.com.br
+Cloud e dados
 
 Sou o desenvolvedor responsável pelas automações do Mapeio processos e fluxos de trabalho, identifico gargalos e ineficiências e desenho soluções para otimizar as rotinas da instituição.
 
