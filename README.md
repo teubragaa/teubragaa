@@ -3,12 +3,6 @@
 Sou Mateus Braga, estudante de Engenharia de Software, com foco em automação,
 Cloud e dados
 
-Sou o desenvolvedor responsável pelas automações do Mapeio processos e fluxos de trabalho, identifico gargalos e ineficiências e desenho soluções para otimizar as rotinas da instituição.
-
-Atuo em todo o ciclo das automações: do levantamento e desenvolvimento à implementação. Trabalho com Python, low code (n8n, Power Automate) e plataformas de orquestração e agentes de IA.
-
-Também implementei o Grafana para dar visibilidade às automações, acompanhar sua execução e fortalecer a rastreabilidade e a observabilidade dos processos.
-
 <div align="center">
   <img height="160em" src="https://github-readme-stats.vercel.app/api?username=teubragaa&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=teubragaa&layout=compact&theme=github_dark"/>
